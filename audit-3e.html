@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auditing 3E — Case Study · Fabian Avila</title>
+<meta name="description" content="A UX and accessibility audit of 3E, an enterprise financial-management platform for large law firms — turning usability and accessibility gaps into a prioritized roadmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .num-step .no{font-family:var(--display);font-weight:700;font-size:32px;color:var(--coral-700);line-height:1;}
+  .num-step h3{font-family:var(--body);font-weight:600;font-size:18px;margin-top:10px;}
+  .deliverables{display:grid;grid-template-columns:1fr 1fr;gap:10px 32px;margin-top:8px;}
+  .deliverables li{font-size:16px;color:var(--ink-700);padding-left:22px;position:relative;}
+  .deliverables li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--coral-500);}
+  .rec-row{display:flex;gap:20px;border-top:1px solid var(--ink-200);padding:20px 0;}
+  .rec-row .no{font-family:var(--display);font-weight:700;font-size:28px;color:var(--coral-300);min-width:44px;}
+  .rec-row h3{font-family:var(--body);font-weight:600;font-size:19px;margin-bottom:4px;}
+  .rec-row p{font-size:16px;line-height:24px;color:var(--ink-700);}
+  .principle{background:var(--coral-100);border:1px solid var(--coral-300);border-radius:16px;padding:28px;margin-top:8px;}
+  .principle .lbl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--coral-700);margin-bottom:10px;}
+  .principle p{font-size:18px;line-height:27px;color:var(--ink-800);}
+  .ba .lab{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-500);margin-bottom:10px;}
+  .ba p{font-size:15px;line-height:23px;color:var(--ink-700);margin-top:12px;}
+  .able-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px;}
+  @media (max-width:860px){ .deliverables,.able-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="logo" href="index.html">Fabian Avila<span class="dot">.</span></a>
+      <div class="nav-right">
+        <a class="lnk" href="about.html">About</a>
+        <a class="lnk" href="index.html#work">Work</a>
+        <a class="lnk" href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">Let's talk</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="cs-hero">
+    <div class="wrap">
+      <p class="eyebrow">Case study · Enterprise UX &amp; accessibility audit</p>
+      <h1>Auditing 3E, an enterprise platform for legal teams</h1>
+      <p class="sub">A UX and accessibility audit of 3E, a financial-management and time-entry platform used by large law firms — turning usability and accessibility gaps into a prioritized roadmap, from quick visual wins to a redesigned future state.</p>
+      <div class="cs-meta">
+        <div class="s"><div class="k">Role</div><div class="v">Lead UX/UI · Accessibility</div></div>
+        <div class="s"><div class="k">Domain</div><div class="v">Legal billing &amp; time entry</div></div>
+        <div class="s"><div class="k">Year</div><div class="v">2024–2025</div></div>
+        <div class="s"><div class="k">Scope</div><div class="v">Audit + redesign roadmap</div></div>
+      </div>
+      <figure class="cs-cover" style="margin-top:40px;">
+        <span class="ph">audit-3e-hero.jpg</span>
+        <img src="images/audit-3e-hero.jpg" alt="3E platform audit overview" onerror="this.remove()">
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap cs-body">
+
+    <!-- OVERVIEW -->
+    <section class="cs-block">
+      <p class="eyebrow">Overview</p>
+      <h2>Context &amp; engagement</h2>
+      <div class="cs-prose"><p>3E is an enterprise financial-management and time-entry platform used by large law firms. Its dashboards and billing workflows carry a lot of power, but years of feature growth left the experience dense and hard to act on. We were brought in to audit the product, surface where usability and accessibility break down for each type of user, and turn those findings into a prioritized improvement roadmap.</p></div>
+      <div class="grid grid--3" style="margin-top:32px;">
+        <div class="info-card"><span class="cs-sublabel" style="color:var(--ink-500);">What is 3E</span><p>An enterprise financial-management and time-entry platform for large law firms.</p></div>
+        <div class="info-card"><span class="cs-sublabel" style="color:var(--ink-500);">Who uses it</span><p>Billing timekeepers, associate attorneys and managing partners.</p></div>
+        <div class="info-card"><span class="cs-sublabel" style="color:var(--ink-500);">The ask</span><p>Audit dashboards and time entry, expose UX and accessibility gaps, and define a roadmap.</p></div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="cs-block">
+      <p class="eyebrow">Approach</p>
+      <h2>A design-sprint-led audit</h2>
+      <div class="grid grid--3" style="margin-top:24px;">
+        <div class="info-card num-step"><span class="no">01</span><h3>Understand the platform</h3><p>Map how 3E works end-to-end with stakeholders and the existing flows.</p></div>
+        <div class="info-card num-step"><span class="no">02</span><h3>Map the problem</h3><p>Pinpoint where usability and accessibility break down for each role.</p></div>
+        <div class="info-card num-step"><span class="no">03</span><h3>Define success metrics</h3><p>Agree on what "better" means before designing any solution.</p></div>
+      </div>
+      <div style="margin-top:32px;">
+        <div class="cs-sublabel" style="color:var(--ink-500);">Key deliverables</div>
+        <ul class="deliverables">
+          <li>Problem statement &amp; success criteria</li>
+          <li>High-fidelity prototypes of improved screens</li>
+          <li>User-testing findings report</li>
+          <li>Comprehensive audit document</li>
+          <li>Prioritized implementation roadmap</li>
+          <li>Stakeholder presentation deck</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PERSONAS -->
+    <section class="cs-block">
+      <p class="eyebrow">Personas</p>
+      <h2>Who we designed for</h2>
+      <div class="cs-prose"><p>Three roles share the platform but judge it by very different goals, so every recommendation was weighed against all three.</p></div>
+      <div class="grid grid--3" style="margin-top:24px;">
+        <div class="persona">
+          <div class="nm">Sarah Mitchell</div>
+          <div class="who">Billing Timekeeper · Age 32 · 8 yrs in legal billing</div>
+          <div class="lbl">Goal</div><p class="blurb">Streamline billing to cut manual errors and improve efficiency.</p>
+          <div class="lbl">Pain points</div>
+          <ul><li>Can't act directly from dashboards (e.g. write off A/R)</li><li>Batch-processing delays bottleneck billing cycles</li><li>Manual entry creates errors and no real-time visibility</li></ul>
+          <div class="lbl">Needs</div>
+          <ul><li>Actionable dashboards</li><li>Real-time data sync</li><li>Error detection &amp; customizable reports</li></ul>
+        </div>
+        <div class="persona">
+          <div class="nm">Michael Rodriguez</div>
+          <div class="who">Associate Attorney · Age 29 · 4 yrs post-bar (Corporate)</div>
+          <div class="lbl">Goal</div><p class="blurb">Maximize billable hours without sacrificing work quality.</p>
+          <div class="lbl">Pain points</div>
+          <ul><li>Manual time entry disrupts legal work</li><li>Hard to allocate time across many cases</li><li>Switching between systems kills productivity</li></ul>
+          <div class="lbl">Needs</div>
+          <ul><li>Narrative input that converts to entries</li><li>Multi-activity logging &amp; mobile entry</li><li>Performance tracking vs. targets</li></ul>
+        </div>
+        <div class="persona">
+          <div class="nm">Jennifer Chen</div>
+          <div class="who">Managing Partner · Age 45 · 20+ yrs, 8 in management</div>
+          <div class="lbl">Goal</div><p class="blurb">Optimize firm profitability through data-driven decisions.</p>
+          <div class="lbl">Pain points</div>
+          <ul><li>Dashboards don't surface actionable insight</li><li>Data fragmented across systems</li><li>No predictive analytics for proactive calls</li></ul>
+          <div class="lbl">Needs</div>
+          <ul><li>Executive KPI dashboards</li><li>Predictive analytics &amp; alerts</li><li>Benchmarking vs. industry</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINDINGS -->
+    <section class="cs-block">
+      <p class="eyebrow">Audit findings</p>
+      <h2>Where the experience broke down</h2>
+      <div class="cs-prose"><p>Power without payoff: the platform held everything users needed, but density, flat hierarchy and weak contrast made it hard to read, harder to act on, and inaccessible for some.</p></div>
+      <div class="grid grid--3" style="margin-top:32px;">
+        <div class="info-card chal-card"><span class="tag">Usability</span><h3>Read-only dashboards</h3><p>Users can see data but can't act on it (e.g. writing off A/R) so they leave the platform to finish the job.</p></div>
+        <div class="info-card chal-card"><span class="tag">Visual</span><h3>Flat visual hierarchy</h3><p>Uniform font size, weight and colour make every element compete; nothing guides the eye to what matters.</p></div>
+        <div class="info-card chal-card"><span class="tag">Layout</span><h3>Cramped, uneven layout</h3><p>A dense sidebar with long labels, plus inconsistent spacing and alignment, reads as cluttered and unpolished.</p></div>
+        <div class="info-card chal-card"><span class="tag">Accessibility</span><h3>Low-contrast colour scheme</h3><p>The blue-and-white palette and colour-only states fail contrast and exclude colour-blind users.</p></div>
+        <div class="info-card chal-card"><span class="tag">IA</span><h3>Unclear architecture</h3><p>The link between "Workflow Inbox" and "Workflow Process" is unclear, and "Other Dashboards" groups items arbitrarily.</p></div>
+        <div class="info-card chal-card"><span class="tag">Content</span><h3>Generic icons &amp; ambiguous copy</h3><p>Stock icons add no meaning, and mixed-language labels (e.g. "Modification de documents pro forma") confuse users.</p></div>
+      </div>
+    </section>
+
+    <!-- ACCESSIBILITY & COGNITIVE LOAD -->
+    <section class="cs-block">
+      <p class="eyebrow">Accessibility &amp; cognitive load</p>
+      <h2>Testing what users actually perceive</h2>
+      <div class="cs-prose"><p>A three-stage tooling stack moved the audit from opinion to evidence, measuring contrast, cognitive load and real attention before recommending a single change.</p></div>
+      <div class="grid grid--3" style="margin-top:32px;">
+        <div class="info-card"><span class="cs-sublabel">Phase 1 · Design analysis</span><h3>Stark</h3><p>Colour-contrast compliance and a WCAG 2.1 AA baseline established across every screen.</p></div>
+        <div class="info-card"><span class="cs-sublabel">Phase 2 · AI assessment</span><h3>Able</h3><p>Cognitive-load analysis, screen-reader compatibility and information-processing complexity, automated.</p></div>
+        <div class="info-card"><span class="cs-sublabel">Phase 3 · User validation</span><h3>Maze</h3><p>Real testing with accessibility-focused participants, measuring performance and iterating.</p></div>
+      </div>
+      <div style="margin-top:32px;">
+        <div class="cs-sublabel" style="color:var(--ink-500);">Able: attention &amp; cognitive-load analysis</div>
+        <div class="able-grid">
+          <figure><div class="cs-fig wide" style="height:200px;"><span class="ph">audit-3e-able-1.jpg</span><img src="images/audit-3e-able-1.jpg" alt="Focus map" onerror="this.remove()"></div><figcaption class="cs-figcap">Focus map: what the eye catches in the first 3–5 seconds.</figcaption></figure>
+          <figure><div class="cs-fig wide" style="height:200px;"><span class="ph">audit-3e-able-2.jpg</span><img src="images/audit-3e-able-2.jpg" alt="Attention heatmap" onerror="this.remove()"></div><figcaption class="cs-figcap">Attention heatmap: warm areas pull the most attention.</figcaption></figure>
+          <figure><div class="cs-fig wide" style="height:200px;"><span class="ph">audit-3e-able-3.jpg</span><img src="images/audit-3e-able-3.jpg" alt="Attention hotspots" onerror="this.remove()"></div><figcaption class="cs-figcap">Hotspots: element-level attention, validated against intended hierarchy.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section class="cs-block">
+      <p class="eyebrow">Recommendations</p>
+      <h2>From quick wins to a real solution</h2>
+      <div class="principle">
+        <div class="lbl">Guiding principle</div>
+        <p>Fix the visible problems fast to build trust, but don't redesign on assumptions. Beyond the dashboard, deeper changes need real user research first, or they're just band-aids on the core usability issues.</p>
+      </div>
+      <div style="margin-top:24px;">
+        <div class="rec-row"><span class="no">01</span><div><h3>Initial visual enhancements</h3><p>Quick wins on the Dashboard first (contrast, hierarchy and spacing) for immediate, tangible progress.</p></div></div>
+        <div class="rec-row"><span class="no">02</span><div><h3>Comprehensive user research</h3><p>Interviews, behavioural analysis and workflow mapping for primary and secondary users.</p></div></div>
+        <div class="rec-row"><span class="no">03</span><div><h3>User validation &amp; persona refinement</h3><p>Validate personas, workflows and touchpoints against real behaviour, not assumptions.</p></div></div>
+        <div class="rec-row"><span class="no">04</span><div><h3>Strategy for core UX challenges</h3><p>Restructure navigation, optimise information architecture and streamline key flows.</p></div></div>
+        <div class="rec-row"><span class="no">05</span><div><h3>Chatbot integration exploration</h3><p>Assistive, in-context guidance explored as part of broader usability improvements.</p></div></div>
+      </div>
+    </section>
+
+    <!-- CURRENT → FUTURE -->
+    <section class="cs-block">
+      <p class="eyebrow">Current → future state</p>
+      <h2>What changed, and why</h2>
+      <div class="cs-prose"><p>The first quick win re-imagined the workflow experience: the same data, finally made readable and actionable.</p></div>
+      <div class="cs-gallery" style="margin-top:24px;">
+        <div class="ba">
+          <div class="lab">Before · Current 3E</div>
+          <figure class="cs-fig wide"><span class="ph">audit-3e-before.jpg</span><img src="images/audit-3e-before.jpg" alt="Current 3E workflow screen" onerror="this.remove()"></figure>
+          <p>Dense, low-contrast cards pack every workflow together. The data is visible but inert: users read it, then leave the screen to actually do anything.</p>
+        </div>
+        <div class="ba">
+          <div class="lab">After · Redesign</div>
+          <figure class="cs-fig wide"><span class="ph">audit-3e-after.jpg</span><img src="images/audit-3e-after.jpg" alt="Redesigned 3E workflow table" onerror="this.remove()"></figure>
+          <p>The workflow becomes an actionable table: every row carries an explicit Open action, navigation is grouped and labelled, and generous spacing restores hierarchy and readability.</p>
+        </div>
+      </div>
+      <div style="margin-top:28px;">
+        <div class="cs-sublabel" style="color:var(--ink-500);">What improved</div>
+        <ul class="deliverables">
+          <li>Actionable rows: act without leaving the view</li>
+          <li>Grouped, labelled navigation</li>
+          <li>Restored visual hierarchy</li>
+          <li>Higher contrast &amp; accessible states</li>
+          <li>Calmer spacing and density</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- OUTCOME -->
+    <section class="cs-block">
+      <p class="eyebrow">Outcome</p>
+      <h2>From audit to a roadmap the team could act on</h2>
+      <div class="cs-prose"><p>The audit gave the 3E team something they didn't have before: a shared, evidence-based picture of where the experience was failing, and a sequenced plan to fix it without guesswork. By pairing automated analysis with real user validation, every recommendation was defensible rather than an opinion.</p></div>
+      <div class="grid grid--2" style="margin-top:32px;">
+        <div class="info-card"><h3 style="font-size:20px;">WCAG 2.1 AA baseline</h3><p style="font-size:14px;">An accessibility benchmark set across every screen.</p></div>
+        <div class="info-card"><h3 style="font-size:20px;">3-lens evidence</h3><p style="font-size:14px;">Contrast, cognitive load and attention measured, not assumed.</p></div>
+        <div class="info-card"><h3 style="font-size:20px;">5-phase roadmap</h3><p style="font-size:14px;">Quick wins through to a research-led redesign.</p></div>
+        <div class="info-card"><h3 style="font-size:20px;">Quick-win shipped</h3><p style="font-size:14px;">A redesigned, actionable workflow led the rollout.</p></div>
+      </div>
+      <div class="cs-callout" style="margin-top:32px;">
+        <div class="lbl">Learnings</div>
+        <p class="big">The hardest part of an audit isn't finding problems: it's sequencing them. Leading with a visible quick win earned the trust to do the slower, research-led work the product actually needed.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap">
+      <div class="cta-inner">
+        <h2 class="h2">Want the full audit walkthrough?</h2>
+        <p>Happy to walk through the findings, methods and roadmap in detail.</p>
+        <a class="btn btn--onlight" href="contact.html">Let's talk</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <a class="cs-next" href="movi-pass.html">
+      <span class="lbl">Next project</span>
+      <span class="nm">Movi Pass →</span>
+    </a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">Fabian Avila<span class="dot" style="color:var(--coral-600)">.</span></a>
+        <p>UI/UX designer focused on people. Costa Rica.</p>
+      </div>
+      <div class="footer-cols">
+        <div><h4>Navigation</h4><ul><li><a href="about.html">About</a></li><li><a href="index.html#work">Work</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="mailto:avila.solorzano.f@gmail.com">Email</a></li><li><a href="#">LinkedIn</a></li><li><a href="#">Behance</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer-rule"></div>
+    <div class="footer-bottom">
+      <span>© 2026 Fabian Avila</span>
+      <span>LinkedIn · Behance · Dribbble</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
